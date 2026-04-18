@@ -1,4 +1,6 @@
 <Solution>
   <Project Path="AdvancedAssignment01/AdvancedAssignment01.csproj" />
   <Project Path="AdvancedAssignment02/AdvancedAssignment02.csproj" Id="08df8b12-e02d-47e0-91ce-12724e2fe334" />
+  <Project Path="AdvancedAssignment03/AdvancedAssignment03.csproj" Id="32412df2-4b40-4e92-9924-a56a762a8f59" />
+  <Project Path="AdvancedAssignment04/AdvancedAssignment04.csproj" Id="a1eb715d-714a-4831-93be-4f25e79526fb" />
 </Solution>
